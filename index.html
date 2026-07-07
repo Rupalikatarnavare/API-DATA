@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cognifyz Front-End Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Task 1 -->
+    <h1 style="color: blue;">Welcome to My Front-End Project</h1>
+
+    <!-- Task 2 -->
+    <p style="background-color: lightyellow; color: darkred; padding:10px;">
+        This project is created for Cognifyz Front-End Development Internship.
+    </p>
+
+    <img src="https://picsum.photos/600/300" alt="Sample Image">
+
+    <hr>
+
+    <!-- Task 4 -->
+    <button onclick="changeColor()">Change Background Color</button>
+
+    <hr>
+
+    <!-- Task 5 -->
+    <h2>API Data</h2>
+    <button onclick="loadData()">Load API Data</button>
+    <div id="apiData"></div>
+
+    <hr>
+
+    <!-- Task 6 -->
+    <h2>Contact Form</h2>
+
+    <form onsubmit="return validateForm()">
+
+        <label>Name:</label><br>
+        <input type="text" id="name"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" id="email"><br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
